@@ -15,7 +15,7 @@
 
 {% block dialog_body %}
     <form method="post" id="type-form" action="{{ action }}" class="grid gap-4" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\DocumentTemplates\\Infrastructure\\Controller\\DocumentController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\DocumentTemplates\\Integration\\Ui\\Controller\\DocumentController::TOKEN')) }}">
         <twig:Ui:TextInput name="name" id="name" :label="'document_templates.settings.field.name'|trans" :placeholder="'document_templates.settings.field.name_placeholder'|trans" :value="values.name" :error="errors.name|default(null)" maxlength="120" autocomplete="off" required />
         {% if type %}
             <div class="grid gap-1">

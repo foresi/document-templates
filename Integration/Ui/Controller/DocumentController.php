@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\DocumentTemplates\Infrastructure\Controller;
+namespace Foresi\DocumentTemplates\Integration\Ui\Controller;
 
 use Foresi\DocumentTemplates\Application\Api\AddSignerInput;
 use Foresi\DocumentTemplates\Application\Api\CancelDocumentInput;
@@ -34,18 +34,17 @@ use Foresi\DocumentTemplates\Domain\DocumentStatus;
 use Foresi\DocumentTemplates\Domain\DocumentType;
 use Foresi\DocumentTemplates\Domain\Signer;
 use Foresi\DocumentTemplates\Domain\SignerSide;
-use Foresi\DocumentTemplates\Infrastructure\Column\DocumentColumns;
-use Foresi\DocumentTemplates\Infrastructure\Screen\DocumentScreen;
-use Foresi\DocumentTemplates\Infrastructure\Screen\TemplatePreview;
+use Foresi\DocumentTemplates\Integration\Ui\Column\DocumentColumns;
+use Foresi\DocumentTemplates\Integration\Ui\Screen\DocumentScreen;
+use Foresi\DocumentTemplates\Integration\Ui\Screen\TemplatePreview;
 use Foresi\Shared\Application\View\Condition;
 use Foresi\Shared\Application\View\ListSlot;
-use Foresi\Shared\Application\View\ListTables;
 use Foresi\Shared\Application\View\ViewFilter;
 use Foresi\Shared\Application\View\WorkingFilter;
 use Foresi\Shared\Contract\RefusalKind;
 use Foresi\Shared\Domain\Id;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
-use Foresi\Ui\Contract\WorkingState;
+use Foresi\Ui\Contract\ListTables;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\InputBag;
@@ -91,7 +90,6 @@ final class DocumentController extends AbstractController
         private readonly DocumentScreen $screen,
         private readonly DocumentLists $lists,
         private readonly DocumentQueries $queries,
-        /** @var ListTables<WorkingState> */
         private readonly ListTables $listTable,
         private readonly FilterSheet $filterSheet,
         private readonly TemplatePreview $preview,

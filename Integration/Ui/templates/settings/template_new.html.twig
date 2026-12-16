@@ -14,7 +14,7 @@
 
 {% block dialog_body %}
     <form method="post" id="template-new-form" action="{{ path('app_document_template_new') }}" class="grid gap-4" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\DocumentTemplates\\Infrastructure\\Controller\\DocumentController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\DocumentTemplates\\Integration\\Ui\\Controller\\DocumentController::TOKEN')) }}">
         <twig:Ui:Select name="typeId" id="typeId" :label="'document_templates.field.type'|trans" :options="types" :value="values.typeId" :error="errors.typeId|default(null)" required />
         <twig:Ui:TextInput name="name" id="name" :label="'document_templates.settings.field.template_name'|trans" :placeholder="'document_templates.settings.field.template_name_placeholder'|trans" :value="values.name" :error="errors.name|default(null)" maxlength="120" autocomplete="off" required />
     </form>

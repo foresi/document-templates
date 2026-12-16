@@ -6,12 +6,13 @@
 
 declare(strict_types=1);
 
-namespace Foresi\DocumentTemplates\Infrastructure\Column;
+namespace Foresi\DocumentTemplates\Integration\Ui\Column;
 
 use Foresi\DocumentTemplates\Application\View\DocumentTemplateLists;
 use Foresi\DocumentTemplates\Application\View\DocumentTypeLists;
 use Foresi\DocumentTemplates\Domain\DocumentType;
 use Foresi\DocumentTemplates\Domain\TemplateVersion;
+use Foresi\DocumentTemplates\Infrastructure\Column\TemplateRow;
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;

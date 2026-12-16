@@ -16,7 +16,7 @@
 
 {% block dialog_body %}
     <form method="post" id="signer-form" action="{{ action }}" class="grid gap-4 sm:grid-cols-2" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\DocumentTemplates\\Infrastructure\\Controller\\DocumentController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\DocumentTemplates\\Integration\\Ui\\Controller\\DocumentController::TOKEN')) }}">
         <div class="sm:col-span-2"><twig:Ui:TextInput name="name" id="name" :label="'document_templates.signer.field.name'|trans" :value="values.name" :error="errors.name|default(null)" maxlength="160" autocomplete="off" required /></div>
         <div class="sm:col-span-2"><twig:Ui:TextInput type="email" name="email" id="email" :label="'document_templates.signer.field.email'|trans" :value="values.email" :error="errors.email|default(null)" maxlength="254" autocomplete="off" /></div>
         <twig:Ui:Select name="side" id="side" :label="'document_templates.signer.field.side'|trans" :options="sides" :value="values.side" :error="errors.side|default(null)" required />

@@ -6,10 +6,11 @@
 
 declare(strict_types=1);
 
-namespace Foresi\DocumentTemplates\Infrastructure\Column;
+namespace Foresi\DocumentTemplates\Integration\Ui\Column;
 
 use Foresi\DocumentTemplates\Application\View\DocumentLists;
-use Foresi\DocumentTemplates\Infrastructure\Screen\DocumentScreen;
+use Foresi\DocumentTemplates\Infrastructure\Column\RecordDocumentRow;
+use Foresi\DocumentTemplates\Integration\Ui\Screen\DocumentScreen;
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;

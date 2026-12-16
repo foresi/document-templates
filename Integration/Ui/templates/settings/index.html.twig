@@ -10,7 +10,7 @@
 {% extends '@Ui/layout/app.html.twig' %}
 
 {% set crumbs = [{label: 'nav.group.settings'|trans}, {label: 'document_templates.settings.title'|trans}] %}
-{% set token = csrf_token(constant('Foresi\\DocumentTemplates\\Infrastructure\\Controller\\DocumentController::TOKEN')) %}
+{% set token = csrf_token(constant('Foresi\\DocumentTemplates\\Integration\\Ui\\Controller\\DocumentController::TOKEN')) %}
 
 {% block title %}{{ 'document_templates.settings.title'|trans }}{% endblock %}
 

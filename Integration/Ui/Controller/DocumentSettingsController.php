@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\DocumentTemplates\Infrastructure\Controller;
+namespace Foresi\DocumentTemplates\Integration\Ui\Controller;
 
 use Foresi\DocumentTemplates\Application\Api\ArchiveDocumentTemplateInput;
 use Foresi\DocumentTemplates\Application\Api\ArchiveDocumentTypeInput;
@@ -27,16 +27,16 @@ use Foresi\DocumentTemplates\Domain\DocumentType;
 use Foresi\DocumentTemplates\Domain\PageSettings;
 use Foresi\DocumentTemplates\Domain\PaperSize;
 use Foresi\DocumentTemplates\Domain\SignatureLevel;
-use Foresi\DocumentTemplates\Infrastructure\Column\DocumentSettingsColumns;
 use Foresi\DocumentTemplates\Infrastructure\Column\TemplateRow;
-use Foresi\DocumentTemplates\Infrastructure\Screen\DocumentScreen;
-use Foresi\DocumentTemplates\Infrastructure\Screen\TemplatePreview;
+use Foresi\DocumentTemplates\Integration\Ui\Column\DocumentSettingsColumns;
+use Foresi\DocumentTemplates\Integration\Ui\Screen\DocumentScreen;
+use Foresi\DocumentTemplates\Integration\Ui\Screen\TemplatePreview;
 use Foresi\Shared\Application\View\ListSlot;
 use Foresi\Shared\Contract\RefusalKind;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
+use Foresi\Ui\Contract\ListTables;
 use Foresi\Ui\Contract\Opens;
 use Foresi\Ui\Contract\WorkingState;
-use Foresi\Ui\View\ListTable;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\JsonResponse;
 use Symfony\Component\HttpFoundation\RedirectResponse;
@@ -79,7 +79,7 @@ final class DocumentSettingsController extends AbstractController
         private readonly TranslatorInterface $translator,
         private readonly DocumentTypeLists $typeLists,
         private readonly DocumentTemplateLists $templateLists,
-        private readonly ListTable $listTable,
+        private readonly ListTables $listTable,
         private readonly FilterSheet $filterSheet,
     ) {
     }

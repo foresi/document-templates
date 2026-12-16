@@ -6,11 +6,11 @@
 
 declare(strict_types=1);
 
-namespace Foresi\DocumentTemplates\Infrastructure\Navigation;
+namespace Foresi\DocumentTemplates\Integration\Ui\Navigation;
 
 use Foresi\DocumentTemplates\Application\DocumentsAccess;
-use Foresi\DocumentTemplates\Infrastructure\Controller\DocumentController;
-use Foresi\DocumentTemplates\Infrastructure\Controller\DocumentSettingsController;
+use Foresi\DocumentTemplates\Integration\Ui\Controller\DocumentController;
+use Foresi\DocumentTemplates\Integration\Ui\Controller\DocumentSettingsController;
 use Foresi\Ui\Contract\Navigation\CoreNavigationAreas;
 use Foresi\Ui\Contract\Navigation\NavigationArea;
 use Foresi\Ui\Contract\Navigation\NavigationItem;

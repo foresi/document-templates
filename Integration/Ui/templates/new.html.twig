@@ -18,7 +18,7 @@
 
 {% block dialog_body %}
     <form method="post" id="document-form" action="{{ path('app_document_new') }}" class="grid gap-4" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\DocumentTemplates\\Infrastructure\\Controller\\DocumentController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\DocumentTemplates\\Integration\\Ui\\Controller\\DocumentController::TOKEN')) }}">
         {% if link %}
             <input type="hidden" name="link_kind" value="{{ link.kind }}">
             <input type="hidden" name="link_id" value="{{ link.id }}">

@@ -16,7 +16,7 @@
 
 {% block dialog_body %}
     <form method="post" id="signed-copy-form" action="{{ path('app_document_signed_copy', {id: document.id}) }}" enctype="multipart/form-data" class="grid gap-2" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\DocumentTemplates\\Infrastructure\\Controller\\DocumentController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\DocumentTemplates\\Integration\\Ui\\Controller\\DocumentController::TOKEN')) }}">
         <label for="file" class="text-small text-ink">{{ 'document_templates.signed_copy.file'|trans }}</label>
         <input type="file" id="file" name="file" accept="application/pdf" required class="text-small text-text"{% if errors.file is defined %} aria-invalid="true" aria-describedby="file-error"{% endif %} data-dialog-untracked>
         <p class="m-0 text-caption text-muted">{{ 'document_templates.signed_copy.help'|trans }}</p>

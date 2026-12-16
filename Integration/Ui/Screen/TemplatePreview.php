@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\DocumentTemplates\Infrastructure\Screen;
+namespace Foresi\DocumentTemplates\Integration\Ui\Screen;
 
 use Foresi\DocumentTemplates\Application\DocumentsRefused;
 use Foresi\DocumentTemplates\Application\TemplateRenderer;

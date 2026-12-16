@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\DocumentTemplates\Infrastructure\Screen;
+namespace Foresi\DocumentTemplates\Integration\Ui\Screen;
 
 use Foresi\DocumentTemplates\Application\DocumentsRefused;
 use Foresi\DocumentTemplates\Application\DocumentsStore;
@@ -21,7 +21,7 @@ use Foresi\DocumentTemplates\Domain\DocumentType;
 use Foresi\DocumentTemplates\Domain\Signer;
 use Foresi\DocumentTemplates\Domain\SignerStatus;
 use Foresi\DocumentTemplates\Infrastructure\Column\RecordDocumentRow;
-use Foresi\DocumentTemplates\Infrastructure\Controller\DocumentController;
+use Foresi\DocumentTemplates\Integration\Ui\Controller\DocumentController;
 use Foresi\Instance\Application\InstanceClock;
 use Foresi\Ui\Contract\Opens;
 use Foresi\Ui\Contract\WorkingState;
